@@ -55,6 +55,8 @@ python pqc-migration/scripts/install_commands.py --agent all --dest /path/to/pro
 python pqc-migration/scripts/install_commands.py --agent claude --dest /path/to/project
 ```
 
+Use a project directory for `--dest`. The installer creates it if needed and exits with status 2 if the path points to a file.
+
 Commands:
 - `/pqc-scan [path]` (`/pqc:scan` in Gemini CLI, `$pqc-migration` in Codex): Audit a repository and deliver a migration plan.
 - `/pqc-tls <host[:port] | https://host:port>` (`/pqc:tls`): Probe a live server for hybrid `X25519MLKEM768` key exchange.
